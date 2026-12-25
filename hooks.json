@@ -1,9 +1,16 @@
 {
   "token-tracker": {
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": "token-tracker hook",
+        "timeout": 10
+      }
+    ],
     "PostInvocation": [
       {
         "type": "command",
-        "command": "node show_tokens.js",
+        "command": "token-tracker hook",
         "timeout": 10
       }
     ]
