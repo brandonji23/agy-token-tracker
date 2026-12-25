@@ -1,0 +1,11 @@
+{
+  "token-tracker": {
+    "PostInvocation": [
+      {
+        "type": "command",
+        "command": "node show_tokens.js",
+        "timeout": 10
+      }
+    ]
+  }
+}
